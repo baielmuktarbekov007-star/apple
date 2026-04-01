@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+           
+    box-sizing: border-box;
+}
+header {
+    background: #313131;
+
+    
+    text-align: center;
+
+    padding: 24px 0;    
+}
+
+main {
+    
+    text-align: center;
+
+    
+    background: #141415;
+}
+
+.title {
+    
+    font-weight: 700;
+    
+    font-size: 40px;
+
+    color: #fff;
+
+    /* Ширина */
+    width: 560px;
+
+   
+    margin: 0 auto;
+}
+
+.link a {
+    font-weight: 700;
+    font-size: 15px;
+    color: #51acff;
+}
+.numbers{
+    color: #ffffff;
+}
+.main_numbers{
+
+    display: flex;
+  justify-content: center;
+  gap:65px;
+}
+.numbers_suptilte{
+    font-weight: 400;
+font-size: 10px;
+color: #fff;
+}
+.main_number{
+    font-weight: 700;
+font-size: 30px;
+}
+.number_subtitle{
+  font-weight: 400;
+font-size: 10px;
+}
+footer{
+background-color: #313131;
+}
